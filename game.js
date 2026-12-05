@@ -245,7 +245,7 @@ function startGame() {
   Events.on(engine, "afterUpdate", updateGame);
 
   bgm.currentTime = 0;
-  bgm.volume = 0.45;
+  bgm.volume = 0.35;
   bgm.play().catch(() => {});
 
   requestAnimationFrame(draw);
